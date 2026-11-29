@@ -6,8 +6,8 @@ plus the Craftopia Academia title screen, splash texts and pack icon. Minecraft 
 ## Server setup (`server.properties`)
 
 ```
-resource-pack=https://raw.githubusercontent.com/furydenoo/mha-legacy-resource-pack/6f892ba0c41a18cd0608e1f333f1804b9bd01e12/MHALegacy-ResourcePack.zip
-resource-pack-sha1=e677db99954d99e4607d1cd3695245d6e6cc2410
+resource-pack=https://raw.githubusercontent.com/furydenoo/mha-legacy-resource-pack/94fc4cf1ea1dee0bcc7fcd0caf7aa31413c1bb49/MHALegacy-ResourcePack.zip
+resource-pack-sha1=e4b5874d3489db463d544df638e4398a8938cb13
 require-resource-pack=true
 resource-pack-prompt={"text":"Craftopia Academia server pack","color":"gold"}
 ```
